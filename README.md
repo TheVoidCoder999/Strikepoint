@@ -1,74 +1,42 @@
 # Strikepoint
 
-**Strikepoint** is a browser-based tactical FPS practice game built with Three.js. Fight humanoid bots across a compact brick training map, manage ammunition, collect weapons and loot, and train for buy-round-style engagements.
+**Strikepoint** is a browser-based tactical FPS practice game built with Three.js. Fight humanoid bots across a brick training map, manage ammunition, collect weapons, and practice with selectable grenades.
 
 ## Features
 
-- First-person aiming and pointer-lock movement
-- Automatic rifle fire: hold the left mouse button to fire automatic weapons
-- Semi-automatic weapons: tap the left mouse button to fire
-- Right-click aiming for scoped rifles
-- Humanoid enemy bots with movement, shooting, respawning, and hit effects
-- Weapon pickups and finite magazines plus reserve ammunition
-- Reloading, sprinting, jumping, recoil, and recoil recovery
-- Throwing grenades with smoke, flash, frag, and HE-style impacts
-- Destructible-style combat effects, loot-style pickups, and tactical cover
-- Built-in bot fallback with an optional loaded HumanoidRobot STL model
-
-## Weapons
-
-Strikepoint includes rifles, snipers, and sidearms such as:
-
-- M4A4 and M4A1-S
-- AK-47
-- SG 553 / SSG 553
-- AUG and FAMAS
-- Galil AR
-- AWP and SSG 08
-- MP9 and MAC-10
-- Desert Eagle, USP-S, Tec-9, and CZ75-Auto
-
-## Grenades
-
-- **Frag grenade** — timed explosive damage in an area
-- **Flashbang** — briefly blinds nearby targets
-- **Smoke grenade** — creates a temporary obscuring cloud
-
-Grenades are thrown with **G**, selected with **1 / 2 / 3**, and the active grenade count is shown in the HUD.
+- First-person movement, mouse aiming, sprinting, and jumping
+- Humanoid bots that pursue and attack the player, with respawning
+- Automatic rifles (hold left-click) and semi-automatic weapons (tap left-click)
+- Rifle pickups, finite magazines, reloads, recoil, and hit feedback
+- Frag grenades, flashbangs, and smoke grenades: select with 1/2/3, then left-click to throw
+- Built-in arena cover and an on-screen HUD
+- SG 553 and SSG 553 rifle pickups
 
 ## Controls
 
 | Action | Control |
 |---|---|
 | Move | WASD |
-| Look / aim | Mouse |
-| Fire | Hold or tap left mouse button |
-| Automatic fire | Hold left mouse button with an automatic rifle |
-| Scope | Right mouse button |
-| Jump | Space |
+| Look | Mouse |
+| Fire automatic weapons | Hold left mouse button |
+| Fire semi-automatic weapons | Tap left mouse button |
+| Throw equipped grenade | Left mouse button |
+| Select grenade | 1 Frag / 2 Flash / 3 Smoke |
+| Return to rifle | Q or 0 |
 | Reload | R |
-| Pick up weapon | E |
+| Pick up weapon | E near a pickup |
 | Sprint | Shift |
-| Throw grenade | G |
-| Select grenade | 1 / 2 / 3 |
+| Jump | Space |
 | Pause / resume | Escape |
 
-## Running locally
-
-Because the game uses ES modules and loads Three.js from a CDN, serve it through a local web server rather than opening the HTML file directly:
+## Run locally
 
 ```bash
 python3 -m http.server 8080
 ```
 
-Then visit `http://localhost:8080/Strikepoint.html`.
+Open `http://localhost:8080/Strikepoint-xperimental.html`. Three.js loads from jsDelivr, so internet access is required.
 
-An internet connection is required for the Three.js CDN and the optional remote humanoid STL model.
+## License
 
-## Technical notes
-
-- Three.js 0.160.0
-- Pointer Lock Controls
-- STLLoader
-- Single-page HTML/CSS/JavaScript implementation
-- MIT licensed
+MIT
